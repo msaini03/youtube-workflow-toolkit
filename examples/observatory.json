@@ -1,0 +1,30 @@
+{
+  "version": 1,
+  "format": "short",
+  "aspect_ratio": "9:16",
+  "duration_sec": 20,
+  "scenes": [
+    {
+      "id": "S01",
+      "start_sec": 0,
+      "end_sec": 10,
+      "prompt": "Original fictional observatory courtyard. Morning mist clears as a brass lantern comes into view. No text overlays.",
+      "continuity_in": "empty courtyard at dawn",
+      "continuity_out": "brass lantern beside stone steps",
+      "voiceover": "The day begins at a quiet observatory.",
+      "camera": "Slow forward dolly",
+      "sound": "Wind through leaves, no music"
+    },
+    {
+      "id": "S02",
+      "start_sec": 10,
+      "end_sec": 20,
+      "prompt": "Original fictional observatory; maintain the same brass lantern and stone steps. Follow the sunlight to a doorway.",
+      "continuity_in": "brass lantern beside stone steps",
+      "continuity_out": "sunlit doorway",
+      "voiceover": "Sunlight reveals the entrance.",
+      "camera": "Gentle pan right",
+      "sound": "Soft natural ambience, no music"
+    }
+  ]
+}
